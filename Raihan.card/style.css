@@ -1,0 +1,41 @@
+body{
+    background-color:#171717;
+    font-family: Arial, Helvetica, sans-serif;
+    color:white;
+    margin:0px;
+}
+
+.profile{
+    width:150px;
+    border:#09090B 1px solid;
+    border-radius: 15px;
+}
+a{
+    text-decoration: none;
+    color:#09090B;
+}
+h2{
+    font-weight:bolder;
+}
+.para{
+    font-family:monospace;
+    color:#171717;
+    margin-bottom: 3px;
+    padding: 1px;
+}
+.card{
+    display: flex;
+    align-items: center;
+    margin-top: 250px;
+    width:400px;
+    margin-right: auto;
+    margin-left: auto;
+    background-color: white;
+    color: #09090B;
+    border: 2px grey solid;
+    border-radius: 10px;
+    padding:20px;
+    display:flex;
+    justify-content:space-around;
+    padding:20px;
+}
